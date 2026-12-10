@@ -11,7 +11,7 @@ export const profile = {
   cv: import.meta.env.BASE_URL + "Heritage_Adegbite_CV.pdf",
   tagline: "Firmware that sees, decides and flies.",
   intro: [
-    "I build real-time firmware on ESP32 and FreeRTOS, put computer-vision models on microcontrollers and NVIDIA Jetson boards, and implement published machine-learning research from scratch to learn how it works.",
+    "I build real-time firmware on STM32, ESP32 and FreeRTOS, put computer-vision models on microcontrollers and NVIDIA Jetson boards, and implement published machine-learning research from scratch to learn how it works.",
     "I'm studying for an MSc in Machine Learning, Sensors and Systems at BTH in Sweden, after finishing my B.Eng. as the best graduating student in Electrical Engineering at Bowen University.",
   ],
   summary:
@@ -122,7 +122,7 @@ export const education = [
 ];
 
 export const skills = [
-  { group: "Embedded", items: ["C/C++", "Python", "ESP32", "Arduino", "FreeRTOS (queues, semaphores, ISR-safe design)", "I²C", "SPI", "UART", "CAN"] },
+  { group: "Embedded", items: ["C/C++", "Python", "STM32", "ESP32", "Raspberry Pi", "NVIDIA Jetson", "Arduino", "FreeRTOS (queues, semaphores, ISR-safe design)", "I²C", "SPI", "UART", "CAN"] },
   { group: "Hardware", items: ["PCB design in KiCad", "Sensor interfacing", "Oscilloscope and logic analyzer", "Datasheet-driven bring-up"] },
   { group: "Robotics", items: ["PID control", "IMU and camera sensor fusion", "ROS", "MATLAB"] },
   { group: "Edge AI", items: ["PyTorch", "Vision transformers", "Contrastive learning", "Knowledge distillation", "TensorFlow Lite Micro", "Edge Impulse", "YOLOv8", "OpenCV", "TensorRT", "Quantization", "Roboflow"] },
@@ -131,6 +131,7 @@ export const skills = [
 ];
 
 export const recognition = [
+  { title: "2nd Place, Campor × BUILD Hackathon", detail: "Saab × Marine Technology Center challenge, Karlskrona, 2026" },
   { title: "Best Graduating Student", detail: "Department of Electrical Engineering, Bowen University, 2025" },
   { title: "Winner, Bowen University Pitch Competition", detail: "2023" },
   { title: "Academic tutor", detail: "Control Systems and Digital Electronics, 2020 – 2025" },
